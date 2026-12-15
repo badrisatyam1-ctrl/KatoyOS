@@ -1,16 +1,18 @@
 # KatoyOS
 
-> **Tagline:** "Stable. Rapid. Resilient. (Somehow.)"
+> **Tagline:** "Built on jokes. Powered by Linux. Surprisingly serious."
 
-## The Origin Story
+## Born from Chaos. Built to Boot.
 
-**KatoyOS ay nabuo lang nang puros sa kalokohan.** Nagsimula ito bilang trip, biro, at eksperimento—walang grand master plan, walang seryosong corporate vision, basta tingin lang kung hanggang saan aabot ang kalokohan. Somehow, nauwi ito sa isang totoong Linux-based desktop OS project.
+KatoyOS started with one simple idea: **what if we turned pure kalokohan into an actual operating system?** No billion-dollar roadmap. No boardroom brainstorm. Just curiosity, questionable decisions, and a Raspberry Pi that had no idea what was coming.
 
-Jokes aside, the project is built with actual scripts, configurations, and Raspberry Pi OS tooling. The humor is in the origin story; the technical work is real. Use it, break it, learn from it, and enjoy the ride.
+Somehow, the joke became a real Linux desktop project. Under the memes are real scripts, carefully tuned configurations, and serious Raspberry Pi OS engineering. The origin may be chaos—but the goal is a desktop that works.
+
+**We came for the kalokohan. We stayed for the kernel.**
 
 ---
 
-**KatoyOS** is a lightweight, modern, easy-to-use desktop operating system specifically engineered for the **Raspberry Pi 3 Model B (only)**, built on top of Debian 13 ("trixie") via Raspberry Pi OS tooling (`pi-gen`, 32-bit `armhf`).
+**KatoyOS** is a lightweight, modern desktop operating system built specifically for the **Raspberry Pi 3 Model B**, based on Debian 13 ("trixie") and Raspberry Pi OS tooling (`pi-gen`, 32-bit `armhf`). Small board. Big ambitions. Questionable origin story.
 
 ---
 
