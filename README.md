@@ -1,6 +1,14 @@
 # KatoyOS
 
-> **Tagline:** "Stable. Rapid. Resilient."
+> **Tagline:** "Stable. Rapid. Resilient. (Somehow.)"
+
+## The Origin Story
+
+**KatoyOS ay nabuo lang nang puros sa kalokohan.** Nagsimula ito bilang trip, biro, at eksperimento—walang grand master plan, walang seryosong corporate vision, basta tingin lang kung hanggang saan aabot ang kalokohan. Somehow, nauwi ito sa isang totoong Linux-based desktop OS project.
+
+Jokes aside, the project is built with actual scripts, configurations, and Raspberry Pi OS tooling. The humor is in the origin story; the technical work is real. Use it, break it, learn from it, and enjoy the ride.
+
+---
 
 **KatoyOS** is a lightweight, modern, easy-to-use desktop operating system specifically engineered for the **Raspberry Pi 3 Model B (only)**, built on top of Debian 13 ("trixie") via Raspberry Pi OS tooling (`pi-gen`, 32-bit `armhf`).
 
@@ -132,7 +140,7 @@ A GitHub Actions workflow is provided in `.github/workflows/build.yml`. It runs 
 
 ```
 katoyos/
-├── README.md                                    # Product overview, previews, build & flash guide
+├── README.md                                    # Project story, overview, previews, build & flash guide
 ├── LICENSE                                      # MIT License
 ├── config                                       # pi-gen build configuration
 ├── build.sh                                     # Automated Docker-based build script
@@ -163,7 +171,7 @@ katoyos/
     │       ├── gtk-settings.ini                 # GTK3 dark theme & DMZ-White cursor settings
     │       ├── lxqt.conf                        # LXQt theme, icon theme, and Qt dark palette
     │       ├── panel.conf                       # 48px panel layout, quicklaunch, taskbar, clock
-    │       └── pcmanfm-settings.conf            # PCManFM-Qt desktop wallpaper & colors
+    │       └── pcmanfm-settings.conf             # PCManFM-Qt desktop wallpaper & colors
     ├── 03-tools/                                # Built-in utilities, policies, and launchers
     │   └── files/
     │       ├── katoy-browser                    # Lightweight web browser with search fallback
